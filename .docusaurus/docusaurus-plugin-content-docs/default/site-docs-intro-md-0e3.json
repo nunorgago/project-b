@@ -1,0 +1,29 @@
+{
+  "id": "intro",
+  "title": "Project B",
+  "description": "This is project B documentation section.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/",
+  "permalink": "/project-b/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/nunorgago/project-a/edit/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "slug": "/",
+    "id": "intro",
+    "title": "Project B",
+    "hide_table_of_contents": true
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Deployment",
+    "permalink": "/project-b/deployment"
+  },
+  "next": {
+    "title": "Setup",
+    "permalink": "/project-b/setup"
+  }
+}
