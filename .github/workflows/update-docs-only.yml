@@ -9,6 +9,8 @@ on:
 jobs:
   update-docs-only:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write   # <-- gives push access to repo
 
     steps:
       - name: Checkout repository
